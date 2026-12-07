@@ -1,0 +1,16 @@
+/Users/k/c#workspace/test1/bin/Debug/net7.0/test1
+/Users/k/c#workspace/test1/bin/Debug/net7.0/test1.deps.json
+/Users/k/c#workspace/test1/bin/Debug/net7.0/test1.runtimeconfig.json
+/Users/k/c#workspace/test1/bin/Debug/net7.0/test1.dll
+/Users/k/c#workspace/test1/bin/Debug/net7.0/test1.pdb
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.AssemblyInfoInputs.cache
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.AssemblyInfo.cs
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.csproj.CoreCompileInputs.cache
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.dll
+/Users/k/c#workspace/test1/obj/Debug/net7.0/refint/test1.dll
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.pdb
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.genruntimeconfig.cache
+/Users/k/c#workspace/test1/obj/Debug/net7.0/ref/test1.dll
+/Users/k/c#workspace/test1/bin/Debug/net7.0/test1.runtimeconfig.dev.json
+/Users/k/c#workspace/test1/obj/Debug/net7.0/test1.csproj.Up2Date
